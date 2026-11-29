@@ -1,5 +1,6 @@
 import os
 import sys
+import re
 import json
 import logging
 from typing import Optional
@@ -43,9 +44,11 @@ def _find_data_file(filename: str, user_dir: str) -> str:
                 filename, ', '.join(_data_search_roots(user_dir)))
     return candidates[0]
 
-# {register_num: (name, unit, data_type, category)}
+# {register_num: (name, unit, data_type, category[, scale])}
 # register_num = PDU_address + 1  (1-indexed, igual que la nomenclatura Schneider/Modicon)
-RegMap = dict[int, tuple[str, str, str, str]]
+# scale es opcional (por defecto 1): valor = crudo * scale. Lo usan los medidores
+# que entregan enteros con resolución fija, como el ABB M4M (0,1 V; 0,01 kWh...).
+RegMap = dict[int, tuple]
 
 _DTYPE_MAP = {
     'FLOAT32':  'FLOAT32',
@@ -58,6 +61,7 @@ _DTYPE_MAP = {
     'UINT16':   'UINT16',
     'UINT32':   'UINT32',
     'INT64':    'INT64',
+    'UINT64':   'UINT64',
     'DATETIME': 'DATETIME',
 }
 
@@ -128,37 +132,96 @@ def load_schneider_xls(filepath: str, device_col: int) -> RegMap:
     return reg_map
 
 
+# Columnas (0-based) de la hoja 'Mapping Table' del mapa ABB M4M.
+_M4M_COL_PARAM   = 0    # Parameter
+_M4M_COL_UNIT    = 1    # Unit
+_M4M_COL_DETAILS = 2    # Details ('L1, L2, L3', 'Tariff from 1 to 6', 'L1'...)
+_M4M_COL_RES     = 3    # Resolution (0,1 V; 0,01 A; 0,01 kWh...) = escala
+_M4M_COL_DTYPE   = 4    # Data Type (Unsigned / Signed / Float)
+_M4M_COL_REG     = 7    # Reg (Dec): dirección del CABLE (hex 5000 = 20480)
+_M4M_COL_QTY     = 8    # Nr of quantities (por fase, por tarifa...)
+_M4M_COL_NREGS   = 10   # Nr of registers (total de la fila)
+_M4M_COL_GROUP   = 12   # Functionality group
+
+_M4M_INT_TYPES = {
+    ('Unsigned', 1): 'UINT16', ('Unsigned', 2): 'UINT32', ('Unsigned', 4): 'UINT64',
+    ('Signed', 1):   'INT16',  ('Signed', 2):   'INT32',  ('Signed', 4):   'INT64',
+    ('Float', 2):    'FLOAT32',
+}
+
+
+def _m4m_suffixes(details: str, qty: int) -> list[str]:
+    """Sufijo de nombre para cada cantidad de una fila M4M."""
+    if qty <= 1:
+        return [details]
+    parts = [p.strip() for p in details.split(',')] if details else []
+    if len(parts) == qty:
+        return parts
+    if re.match(r'Tariff from 1 to \d+', details or ''):
+        return [f'T{n}' for n in range(1, qty + 1)]
+    m = re.match(r'(.*?)\s*\(2nd', details or '')
+    if m:   # armónicos: 'L1 (2nd,3rd…40th)' → 'L1 H2' … 'L1 H40'
+        return [f'{m.group(1)} H{n}'.strip() for n in range(2, qty + 2)]
+    if details:
+        return [f'{details} #{n}' for n in range(1, qty + 1)]
+    return [str(n) for n in range(1, qty + 1)]
+
+
 def load_m4m_xlsx(filepath: str) -> RegMap:
+    """ABB M4M 20/30 desde la planilla oficial (9AKK107492A7627 rev. F).
+
+    - ``Reg (Dec)`` es la dirección del cable (PDU); la clave del mapa es
+      PDU + 1, como en el resto de medidores.
+    - El tipo sale de Data Type y de los registros por valor
+      (Nr of registers / Nr of quantities): las energías son de 64 bits.
+    - Las filas con varias cantidades (por fase, por tarifa) se expanden a un
+      registro por cantidad.
+    - ``Resolution`` se guarda como escala (5.º elemento de la entrada).
+    """
     wb = openpyxl.load_workbook(filepath, read_only=True, data_only=True)
     ws = wb['Mapping Table']
     reg_map: RegMap = {}
+    parameter = unit_block = ''
 
     for row in ws.iter_rows(min_row=3, values_only=True):
-        if not row or row[0] is None:
+        if not row or len(row) <= _M4M_COL_NREGS:
+            continue
+        # Las filas de continuación dejan Parameter (y a veces Unit) en blanco:
+        # heredan los de la última fila con nombre.
+        if row[_M4M_COL_PARAM]:
+            parameter = str(row[_M4M_COL_PARAM]).strip()
+            unit_block = str(row[_M4M_COL_UNIT]).strip() if row[_M4M_COL_UNIT] else ''
+        reg_dec = row[_M4M_COL_REG]
+        dtype_raw = str(row[_M4M_COL_DTYPE] or '').strip()
+        if not parameter or not isinstance(reg_dec, (int, float)):
             continue
 
-        parameter = str(row[0]).strip()
-        unit = str(row[1]).strip() if row[1] else ''
-        dtype_raw = str(row[4]).strip() if row[4] else ''
-        reg_dec = row[7]
-        nr_regs = row[10]
+        unit = str(row[_M4M_COL_UNIT]).strip() if row[_M4M_COL_UNIT] else unit_block
+        details = str(row[_M4M_COL_DETAILS]).strip() if row[_M4M_COL_DETAILS] else ''
+        res = row[_M4M_COL_RES]
+        scale = float(res) if isinstance(res, (int, float)) and res else 1.0
+        qty_raw, nregs_raw = row[_M4M_COL_QTY], row[_M4M_COL_NREGS]
+        qty = int(qty_raw) if isinstance(qty_raw, (int, float)) and qty_raw else 1
+        nregs = int(nregs_raw) if isinstance(nregs_raw, (int, float)) and nregs_raw else 1
+        per_value = max(1, nregs // qty)
 
-        if not isinstance(reg_dec, (int, float)) or not parameter or not dtype_raw:
+        dtype = _M4M_INT_TYPES.get((dtype_raw, per_value))
+        if dtype is None:
             continue
+        if dtype == 'FLOAT32':
+            scale = 1.0
+        group = (len(row) > _M4M_COL_GROUP and row[_M4M_COL_GROUP]) or ''
+        category = str(group).strip().replace('Data Reading - ', '') or 'Measurement'
 
-        reg_num = int(reg_dec)
-        nr = int(nr_regs) if isinstance(nr_regs, (int, float)) else 1
-
-        if dtype_raw == 'Float':
-            dtype = 'FLOAT32'
-        elif dtype_raw == 'Unsigned':
-            dtype = 'UINT32' if nr >= 2 else 'UINT16'
-        elif dtype_raw == 'Signed':
-            dtype = 'INT32' if nr >= 2 else 'INT16'
-        else:
-            continue
-
-        reg_map[reg_num] = (parameter, unit, dtype, 'Measurement')
+        for k, suffix in enumerate(_m4m_suffixes(details, qty)):
+            reg_num = int(reg_dec) + k * per_value + 1   # PDU + 1
+            if reg_num in reg_map:
+                continue   # la planilla repite alguna dirección: vale la primera
+            name = parameter
+            if suffix and not parameter.endswith(suffix):
+                name = f'{parameter} {suffix}'
+            entry = (name, unit, dtype, category)
+            reg_map[reg_num] = entry + (scale,) if scale != 1.0 else entry
 
     return reg_map
 
