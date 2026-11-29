@@ -139074,1475 +139074,6630 @@
   ]
  },
  "M4M": {
-  "20480": [
+  "20481": [
    "Active energy - import",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20484": [
+  "20485": [
    "Active energy - export",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20488": [
+  "20489": [
    "Active energy - net",
    "kWh",
-   "INT32",
-   "Measurement"
+   "INT64",
+   "Energy (total)",
+   0.01
   ],
-  "20492": [
+  "20493": [
    "Reactive energy - import",
    "kvarh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20496": [
+  "20497": [
    "Reactive energy - export",
    "kvarh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20500": [
+  "20501": [
    "Reactive energy - net",
    "kvarh",
-   "INT32",
-   "Measurement"
+   "INT64",
+   "Energy (total)",
+   0.01
   ],
-  "20504": [
+  "20505": [
    "Apparent energy - import",
    "kVA",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20508": [
+  "20509": [
    "Apparent energy - export",
    "kVA",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (total)",
+   0.01
   ],
-  "20512": [
+  "20513": [
    "Apparent energy - net",
    "kVA",
-   "INT32",
-   "Measurement"
+   "INT64",
+   "Energy (total)",
+   0.01
   ],
-  "20516": [
-   "Active energy - import",
+  "20517": [
+   "Active energy - import CO2 conversion factor",
    "kg / kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy Conversion",
+   0.001
   ],
-  "20532": [
-   "Active energy - import",
+  "20533": [
+   "Active energy - import Currency conversion factor",
    "Currency / kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy Conversion",
+   0.001
   ],
-  "20848": [
-   "Active energy - import (Tariffs)",
+  "20849": [
+   "Active energy - import (Tariffs) T1",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "20880": [
-   "Active energy - export (Tariffs)",
+  "20853": [
+   "Active energy - import (Tariffs) T2",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "20912": [
-   "Reactive energy - import (Tariffs)",
-   "kvarh",
-   "UINT32",
-   "Measurement"
-  ],
-  "20944": [
-   "Reactive energy - export (Tariffs)",
-   "kvarh",
-   "UINT32",
-   "Measurement"
-  ],
-  "21600": [
-   "Active energy - import",
+  "20857": [
+   "Active energy - import (Tariffs) T3",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21612": [
-   "Active energy - export",
+  "20861": [
+   "Active energy - import (Tariffs) T4",
    "kWh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21624": [
-   "Active energy - net",
+  "20865": [
+   "Active energy - import (Tariffs) T5",
    "kWh",
-   "INT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21636": [
-   "Reactive energy - import",
+  "20869": [
+   "Active energy - import (Tariffs) T6",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20881": [
+   "Active energy - export (Tariffs) T1",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20885": [
+   "Active energy - export (Tariffs) T2",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20889": [
+   "Active energy - export (Tariffs) T3",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20893": [
+   "Active energy - export (Tariffs) T4",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20897": [
+   "Active energy - export (Tariffs) T5",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20901": [
+   "Active energy - export (Tariffs) T6",
+   "kWh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20913": [
+   "Reactive energy - import (Tariffs) T1",
    "kvarh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21648": [
-   "Reactive energy - export",
+  "20917": [
+   "Reactive energy - import (Tariffs) T2",
    "kvarh",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21660": [
-   "Reactive energy - net",
+  "20921": [
+   "Reactive energy - import (Tariffs) T3",
    "kvarh",
-   "INT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
   ],
-  "21672": [
-   "Apparent energy - import",
+  "20925": [
+   "Reactive energy - import (Tariffs) T4",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20929": [
+   "Reactive energy - import (Tariffs) T5",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20933": [
+   "Reactive energy - import (Tariffs) T6",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20945": [
+   "Reactive energy - export (Tariffs) T1",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20949": [
+   "Reactive energy - export (Tariffs) T2",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20953": [
+   "Reactive energy - export (Tariffs) T3",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20957": [
+   "Reactive energy - export (Tariffs) T4",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20961": [
+   "Reactive energy - export (Tariffs) T5",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "20965": [
+   "Reactive energy - export (Tariffs) T6",
+   "kvarh",
+   "UINT64",
+   "Energy (per tariff)",
+   0.01
+  ],
+  "21601": [
+   "Active energy - import L1",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21605": [
+   "Active energy - import L2",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21609": [
+   "Active energy - import L3",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21613": [
+   "Active energy - export L1",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21617": [
+   "Active energy - export L2",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21621": [
+   "Active energy - export L3",
+   "kWh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21625": [
+   "Active energy - net L1",
+   "kWh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21629": [
+   "Active energy - net L2",
+   "kWh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21633": [
+   "Active energy - net L3",
+   "kWh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21637": [
+   "Reactive energy - import L1",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21641": [
+   "Reactive energy - import L2",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21645": [
+   "Reactive energy - import L3",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21649": [
+   "Reactive energy - export L1",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21653": [
+   "Reactive energy - export L2",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21657": [
+   "Reactive energy - export L3",
+   "kvarh",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21661": [
+   "Reactive energy - net L1",
+   "kvarh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21665": [
+   "Reactive energy - net L2",
+   "kvarh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21669": [
+   "Reactive energy - net L3",
+   "kvarh",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21673": [
+   "Apparent energy - import L1",
    "kVA",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per phase)",
+   0.01
   ],
-  "21684": [
-   "Apparent energy - export",
+  "21677": [
+   "Apparent energy - import L2",
    "kVA",
-   "UINT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per phase)",
+   0.01
   ],
-  "21696": [
-   "Apparent energy - net",
+  "21681": [
+   "Apparent energy - import L3",
    "kVA",
-   "INT32",
-   "Measurement"
+   "UINT64",
+   "Energy (per phase)",
+   0.01
   ],
-  "23296": [
+  "21685": [
+   "Apparent energy - export L1",
+   "kVA",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21689": [
+   "Apparent energy - export L2",
+   "kVA",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21693": [
+   "Apparent energy - export L3",
+   "kVA",
+   "UINT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21697": [
+   "Apparent energy - net L1",
+   "kVA",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21701": [
+   "Apparent energy - net L2",
+   "kVA",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "21705": [
+   "Apparent energy - net L3",
+   "kVA",
+   "INT64",
+   "Energy (per phase)",
+   0.01
+  ],
+  "23297": [
    "Three phase system voltage",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23298": [
+  "23299": [
    "Phase voltage L1",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23300": [
+  "23301": [
    "Phase voltage L2",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23302": [
+  "23303": [
    "Phase voltage L3",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23304": [
+  "23305": [
    "Line voltage L1-L2",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23306": [
+  "23307": [
    "Line voltage L3-L2",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23308": [
+  "23309": [
    "Line voltage L1-L3",
    "V",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
-  "23310": [
+  "23311": [
    "Three phase system current",
    "A",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23312": [
-   "Current",
+  "23313": [
+   "Current L1",
    "A",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23314": [
-   "Current",
+  "23315": [
+   "Current L2",
    "A",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23316": [
-   "Current",
+  "23317": [
+   "Current L3",
    "A",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23318": [
-   "Current",
+  "23319": [
+   "Current N",
    "A",
    "UINT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23322": [
-   "Active power",
+  "23323": [
+   "Active power Total",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23324": [
-   "Active power",
+  "23325": [
+   "Active power L1",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23326": [
-   "Active power",
+  "23327": [
+   "Active power L2",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23328": [
-   "Active power",
+  "23329": [
+   "Active power L3",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23330": [
-   "Reactive power",
+  "23331": [
+   "Reactive power Total",
    "var",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23332": [
-   "Reactive power",
+  "23333": [
+   "Reactive power L1",
    "var",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23334": [
-   "Reactive power",
+  "23335": [
+   "Reactive power L2",
    "var",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23336": [
-   "Reactive power",
+  "23337": [
+   "Reactive power L3",
    "var",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23338": [
-   "Apparent power",
+  "23339": [
+   "Apparent power Total",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23340": [
-   "Apparent power",
+  "23341": [
+   "Apparent power L1",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23342": [
-   "Apparent power",
+  "23343": [
+   "Apparent power L2",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23344": [
-   "Apparent power",
+  "23345": [
+   "Apparent power L3",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23346": [
+  "23347": [
    "Frequency",
    "Hz",
    "UINT16",
-   "Measurement"
+   "Real-Time values",
+   0.01
   ],
-  "23347": [
-   "Phase angles power",
+  "23348": [
+   "Phase angles power Total",
    "°",
-   "INT32",
-   "Measurement"
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23349": [
+   "Phase angles power L1",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23350": [
+   "Phase angles power L2",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
   ],
   "23351": [
-   "Phase angles voltage",
+   "Phase angles power L3",
    "°",
-   "INT32",
-   "Measurement"
+   "INT16",
+   "Real-Time values",
+   0.1
   ],
-  "23357": [
-   "Phase angles current",
+  "23352": [
+   "Phase angles voltage L1",
    "°",
-   "INT32",
-   "Measurement"
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23353": [
+   "Phase angles voltage L2",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23354": [
+   "Phase angles voltage L3",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23358": [
+   "Phase angles current L1",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
+  ],
+  "23359": [
+   "Phase angles current L2",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.1
   ],
   "23360": [
-   "Power factors",
-   "",
+   "Phase angles current L3",
+   "°",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.1
   ],
   "23361": [
-   "Power factors",
+   "Power factors Total",
    "",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
   "23362": [
-   "Power factors",
+   "Power factors L1",
    "",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
   "23363": [
-   "Power factors",
+   "Power factors L2",
    "",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
   "23364": [
-   "Current quadrant",
+   "Power factors L3",
    "",
-   "UINT32",
-   "Measurement"
+   "INT16",
+   "Real-Time values",
+   0.001
+  ],
+  "23365": [
+   "Current quadrant Total",
+   "",
+   "UINT16",
+   "Real-Time values"
+  ],
+  "23366": [
+   "Current quadrant L1",
+   "",
+   "UINT16",
+   "Real-Time values"
+  ],
+  "23367": [
+   "Current quadrant L2",
+   "",
+   "UINT16",
+   "Real-Time values"
   ],
   "23368": [
-   "Cosphi (displacement factor)",
-   "°",
-   "INT16",
-   "Measurement"
+   "Current quadrant L3",
+   "",
+   "UINT16",
+   "Real-Time values"
   ],
   "23369": [
-   "Cosphi (displacement factor)",
+   "Cosphi (displacement factor) Total",
    "°",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
   "23370": [
-   "Cosphi (displacement factor)",
+   "Cosphi (displacement factor) L1",
    "°",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
   "23371": [
-   "Cosphi (displacement factor)",
+   "Cosphi (displacement factor) L2",
    "°",
    "INT16",
-   "Measurement"
+   "Real-Time values",
+   0.001
   ],
-  "23508": [
-   "Average current L1",
+  "23372": [
+   "Cosphi (displacement factor) L3",
+   "°",
+   "INT16",
+   "Real-Time values",
+   0.001
+  ],
+  "23509": [
+   "Average current L1 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23510": [
-   "Average current L2",
+  "23511": [
+   "Average current L2 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23512": [
-   "Average current L3",
+  "23513": [
+   "Average current L3 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23514": [
-   "Average current neutral",
+  "23515": [
+   "Average current neutral Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23516": [
-   "Average voltage L1",
+  "23517": [
+   "Average voltage L1 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23518": [
-   "Average voltage L2",
+  "23519": [
+   "Average voltage L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23520": [
-   "Average voltage L3",
+  "23521": [
+   "Average voltage L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23522": [
-   "Average voltage L1-L2",
+  "23523": [
+   "Average voltage L1-L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23524": [
-   "Average voltage L2-L3",
+  "23525": [
+   "Average voltage L2-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23526": [
-   "Average voltage L1-L3",
+  "23527": [
+   "Average voltage L1-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23528": [
-   "Average active power total",
+  "23529": [
+   "Average active power total Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23530": [
-   "Average active power L1",
+  "23531": [
+   "Average active power L1 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23532": [
-   "Average active power L2",
+  "23533": [
+   "Average active power L2 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23534": [
-   "Average active power L3",
+  "23535": [
+   "Average active power L3 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23536": [
-   "Average reactive power total",
+  "23537": [
+   "Average reactive power total Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23538": [
-   "Average reactive power L1",
+  "23539": [
+   "Average reactive power L1 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23540": [
-   "Average reactive power L2",
+  "23541": [
+   "Average reactive power L2 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23542": [
-   "Average reactive power L3",
+  "23543": [
+   "Average reactive power L3 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23544": [
-   "Average apparent power total",
+  "23545": [
+   "Average apparent power total Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23546": [
-   "Average apparent power L1",
+  "23547": [
+   "Average apparent power L1 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23548": [
-   "Average apparent power L2",
+  "23549": [
+   "Average apparent power L2 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23550": [
-   "Average apparent power L3",
+  "23551": [
+   "Average apparent power L3 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23568": [
-   "Maximum current L1",
+  "23569": [
+   "Maximum current L1 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23570": [
-   "Maximum current L2",
+  "23571": [
+   "Maximum current L2 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23572": [
-   "Maximum current L3",
+  "23573": [
+   "Maximum current L3 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23574": [
-   "Maximum current neutral",
+  "23575": [
+   "Maximum current neutral Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23576": [
-   "Maximum voltage L1",
+  "23577": [
+   "Maximum voltage L1 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23578": [
-   "Maximum voltage L2",
+  "23579": [
+   "Maximum voltage L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23580": [
-   "Maximum voltage L3",
+  "23581": [
+   "Maximum voltage L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23582": [
-   "Maximum voltage L1-L2",
+  "23583": [
+   "Maximum voltage L1-L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23584": [
-   "Maximum voltage L2-L3",
+  "23585": [
+   "Maximum voltage L2-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23586": [
-   "Maximum voltage L1-L3",
+  "23587": [
+   "Maximum voltage L1-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23588": [
-   "Maximum active power total",
+  "23589": [
+   "Maximum active power total Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23590": [
-   "Maximum active power L1",
+  "23591": [
+   "Maximum active power L1 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23592": [
-   "Maximum active power L2",
+  "23593": [
+   "Maximum active power L2 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23594": [
-   "Maximum active power L3",
+  "23595": [
+   "Maximum active power L3 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23596": [
-   "Maximum reactive power total",
+  "23597": [
+   "Maximum reactive power total Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23598": [
-   "Maximum reactive power L1",
+  "23599": [
+   "Maximum reactive power L1 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23600": [
-   "Maximum reactive power L2",
+  "23601": [
+   "Maximum reactive power L2 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23602": [
-   "Maximum reactive power L3",
+  "23603": [
+   "Maximum reactive power L3 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23604": [
-   "Maximum apparent power total",
+  "23605": [
+   "Maximum apparent power total Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23606": [
-   "Maximum apparent power L1",
+  "23607": [
+   "Maximum apparent power L1 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23608": [
-   "Maximum apparent power L2",
+  "23609": [
+   "Maximum apparent power L2 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23610": [
-   "Maximum apparent power L3",
+  "23611": [
+   "Maximum apparent power L3 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23628": [
-   "Maximum current L1 timestamp",
+  "23629": [
+   "Maximum current L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23630": [
-   "Maximum current L2 timestamp",
+  "23631": [
+   "Maximum current L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23632": [
-   "Maximum current L3 timestamp",
+  "23633": [
+   "Maximum current L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23634": [
-   "Maximum current neutral timestamp",
+  "23635": [
+   "Maximum current neutral timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23636": [
-   "Maximum voltage L1 timestamp",
+  "23637": [
+   "Maximum voltage L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23638": [
-   "Maximum voltage L2 timestamp",
+  "23639": [
+   "Maximum voltage L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23640": [
-   "Maximum voltage L3 timestamp",
+  "23641": [
+   "Maximum voltage L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23642": [
-   "Maximum voltage L1-L2 timestamp",
+  "23643": [
+   "Maximum voltage L1-L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23644": [
-   "Maximum voltage L2-L3 timestamp",
+  "23645": [
+   "Maximum voltage L2-L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23646": [
-   "Maximum voltage L1-L3 timestamp",
+  "23647": [
+   "Maximum voltage L1-L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23648": [
-   "Maximum active power total timestamp",
+  "23649": [
+   "Maximum active power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23650": [
-   "Maximum active power L1 timestamp",
+  "23651": [
+   "Maximum active power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23652": [
-   "Maximum active power L2 timestamp",
+  "23653": [
+   "Maximum active power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23654": [
-   "Maximum active power L3 timestamp",
+  "23655": [
+   "Maximum active power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23656": [
-   "Maximum reactive power total timestamp",
+  "23657": [
+   "Maximum reactive power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23658": [
-   "Maximum reactive power L1 timestamp",
+  "23659": [
+   "Maximum reactive power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23660": [
-   "Maximum reactive power L2 timestamp",
+  "23661": [
+   "Maximum reactive power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23662": [
-   "Maximum reactive power L3 timestamp",
+  "23663": [
+   "Maximum reactive power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23664": [
-   "Maximum apparent power total timestamp",
+  "23665": [
+   "Maximum apparent power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23666": [
-   "Maximum apparent power L1 timestamp",
+  "23667": [
+   "Maximum apparent power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23668": [
-   "Maximum apparent power L2 timestamp",
+  "23669": [
+   "Maximum apparent power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23670": [
-   "Maximum apparent power L3 timestamp",
+  "23671": [
+   "Maximum apparent power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23688": [
-   "Minimum current L1",
+  "23689": [
+   "Minimum current L1 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23690": [
-   "Minimum current L2",
+  "23691": [
+   "Minimum current L2 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23692": [
-   "Minimum current L3",
+  "23693": [
+   "Minimum current L3 Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23694": [
-   "Minimum current neutral",
+  "23695": [
+   "Minimum current neutral Data value",
    "A",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23696": [
-   "Minimum voltage L1",
+  "23697": [
+   "Minimum voltage L1 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23698": [
-   "Minimum voltage L2",
+  "23699": [
+   "Minimum voltage L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23700": [
-   "Minimum voltage L3",
+  "23701": [
+   "Minimum voltage L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23702": [
-   "Minimum voltage L1-L2",
+  "23703": [
+   "Minimum voltage L1-L2 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23704": [
-   "Minimum voltage L2-L3",
+  "23705": [
+   "Minimum voltage L2-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23706": [
-   "Minimum voltage L1-L3",
+  "23707": [
+   "Minimum voltage L1-L3 Data value",
    "V",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.1
   ],
-  "23708": [
-   "Minimum active power total",
+  "23709": [
+   "Minimum active power total Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23710": [
-   "Minimum active power L1",
+  "23711": [
+   "Minimum active power L1 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23712": [
-   "Minimum active power L2",
+  "23713": [
+   "Minimum active power L2 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23714": [
-   "Minimum active power L3",
+  "23715": [
+   "Minimum active power L3 Data value",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23716": [
-   "Minimum reactive power total",
+  "23717": [
+   "Minimum reactive power total Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23718": [
-   "Minimum reactive power L1",
+  "23719": [
+   "Minimum reactive power L1 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23720": [
-   "Minimum reactive power L2",
+  "23721": [
+   "Minimum reactive power L2 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23722": [
-   "Minimum reactive power L3",
+  "23723": [
+   "Minimum reactive power L3 Data value",
    "var",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23724": [
-   "Minimum apparent power total",
+  "23725": [
+   "Minimum apparent power total Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23726": [
-   "Minimum apparent power L1",
+  "23727": [
+   "Minimum apparent power L1 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23728": [
-   "Minimum apparent power L2",
+  "23729": [
+   "Minimum apparent power L2 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23730": [
-   "Minimum apparent power L3",
+  "23731": [
+   "Minimum apparent power L3 Data value",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values",
+   0.01
   ],
-  "23748": [
-   "Minimum current L1 timestamp",
+  "23749": [
+   "Minimum current L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23750": [
-   "Minimum current L2 timestamp",
+  "23751": [
+   "Minimum current L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23752": [
-   "Minimum current L3 timestamp",
+  "23753": [
+   "Minimum current L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23754": [
-   "Minimum current neutral timestamp",
+  "23755": [
+   "Minimum current neutral timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23756": [
-   "Minimum voltage L1 timestamp",
+  "23757": [
+   "Minimum voltage L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23758": [
-   "Minimum voltage L2 timestamp",
+  "23759": [
+   "Minimum voltage L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23760": [
-   "Minimum voltage L3 timestamp",
+  "23761": [
+   "Minimum voltage L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23762": [
-   "Minimum voltage L1-L2 timestamp",
+  "23763": [
+   "Minimum voltage L1-L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23764": [
-   "Minimum voltage L2-L3 timestamp",
+  "23765": [
+   "Minimum voltage L2-L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23766": [
-   "Minimum voltage L1-L3 timestamp",
+  "23767": [
+   "Minimum voltage L1-L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23768": [
-   "Minimum active power total timestamp",
+  "23769": [
+   "Minimum active power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23770": [
-   "Minimum active power L1 timestamp",
+  "23771": [
+   "Minimum active power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23772": [
-   "Minimum active power L2 timestamp",
+  "23773": [
+   "Minimum active power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23774": [
-   "Minimum active power L3 timestamp",
+  "23775": [
+   "Minimum active power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23776": [
-   "Minimum reactive power total timestamp",
+  "23777": [
+   "Minimum reactive power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23778": [
-   "Minimum reactive power L1 timestamp",
+  "23779": [
+   "Minimum reactive power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23780": [
-   "Minimum reactive power L2 timestamp",
+  "23781": [
+   "Minimum reactive power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23782": [
-   "Minimum reactive power L3 timestamp",
+  "23783": [
+   "Minimum reactive power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23784": [
-   "Minimum apparent power total timestamp",
+  "23785": [
+   "Minimum apparent power total timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23786": [
-   "Minimum apparent power L1 timestamp",
+  "23787": [
+   "Minimum apparent power L1 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23788": [
-   "Minimum apparent power L2 timestamp",
+  "23789": [
+   "Minimum apparent power L2 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23790": [
-   "Minimum apparent power L3 timestamp",
+  "23791": [
+   "Minimum apparent power L3 timestamp Timestamp",
    "",
    "UINT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "23808": [
-   "Voltage THD harmonics",
+  "23809": [
+   "Voltage THD harmonics L1 (THD)",
    "%",
    "UINT16",
-   "Measurement"
+   "Power Quality",
+   0.1
   ],
-  "24576": [
-   "Current harmonics",
+  "23810": [
+   "Voltage THD harmonics L1 H2",
    "%",
    "UINT16",
-   "Measurement"
+   "Power Quality",
+   0.1
   ],
-  "25088": [
-   "Unbalances",
+  "23811": [
+   "Voltage THD harmonics L1 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23812": [
+   "Voltage THD harmonics L1 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23813": [
+   "Voltage THD harmonics L1 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23814": [
+   "Voltage THD harmonics L1 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23815": [
+   "Voltage THD harmonics L1 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23816": [
+   "Voltage THD harmonics L1 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23817": [
+   "Voltage THD harmonics L1 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23818": [
+   "Voltage THD harmonics L1 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23819": [
+   "Voltage THD harmonics L1 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23820": [
+   "Voltage THD harmonics L1 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23821": [
+   "Voltage THD harmonics L1 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23822": [
+   "Voltage THD harmonics L1 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23823": [
+   "Voltage THD harmonics L1 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23824": [
+   "Voltage THD harmonics L1 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23825": [
+   "Voltage THD harmonics L1 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23826": [
+   "Voltage THD harmonics L1 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23827": [
+   "Voltage THD harmonics L1 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23828": [
+   "Voltage THD harmonics L1 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23829": [
+   "Voltage THD harmonics L1 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23830": [
+   "Voltage THD harmonics L1 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23831": [
+   "Voltage THD harmonics L1 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23832": [
+   "Voltage THD harmonics L1 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23833": [
+   "Voltage THD harmonics L1 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23834": [
+   "Voltage THD harmonics L1 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23835": [
+   "Voltage THD harmonics L1 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23836": [
+   "Voltage THD harmonics L1 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23837": [
+   "Voltage THD harmonics L1 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23838": [
+   "Voltage THD harmonics L1 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23839": [
+   "Voltage THD harmonics L1 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23840": [
+   "Voltage THD harmonics L1 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23841": [
+   "Voltage THD harmonics L1 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23842": [
+   "Voltage THD harmonics L1 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23843": [
+   "Voltage THD harmonics L1 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23844": [
+   "Voltage THD harmonics L1 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23845": [
+   "Voltage THD harmonics L1 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23846": [
+   "Voltage THD harmonics L1 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23847": [
+   "Voltage THD harmonics L1 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23848": [
+   "Voltage THD harmonics L1 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23849": [
+   "Voltage THD harmonics L1 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23850": [
+   "Voltage THD harmonics L1 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23851": [
+   "Voltage THD harmonics L1 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23852": [
+   "Voltage THD harmonics L1 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23853": [
+   "Voltage THD harmonics L1 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23854": [
+   "Voltage THD harmonics L1 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23855": [
+   "Voltage THD harmonics L1 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23856": [
+   "Voltage THD harmonics L1 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23857": [
+   "Voltage THD harmonics L1 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23858": [
+   "Voltage THD harmonics L1 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23859": [
+   "Voltage THD harmonics L1 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23860": [
+   "Voltage THD harmonics L1 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23861": [
+   "Voltage THD harmonics L1 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23862": [
+   "Voltage THD harmonics L1 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23863": [
+   "Voltage THD harmonics L1 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23864": [
+   "Voltage THD harmonics L1 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23865": [
+   "Voltage THD harmonics L1 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23866": [
+   "Voltage THD harmonics L1 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23867": [
+   "Voltage THD harmonics L1 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23868": [
+   "Voltage THD harmonics L1 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23869": [
+   "Voltage THD harmonics L1 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23870": [
+   "Voltage THD harmonics L1 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23871": [
+   "Voltage THD harmonics L1 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23937": [
+   "Voltage THD harmonics L2 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23938": [
+   "Voltage THD harmonics L2 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23939": [
+   "Voltage THD harmonics L2 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23940": [
+   "Voltage THD harmonics L2 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23941": [
+   "Voltage THD harmonics L2 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23942": [
+   "Voltage THD harmonics L2 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23943": [
+   "Voltage THD harmonics L2 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23944": [
+   "Voltage THD harmonics L2 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23945": [
+   "Voltage THD harmonics L2 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23946": [
+   "Voltage THD harmonics L2 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23947": [
+   "Voltage THD harmonics L2 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23948": [
+   "Voltage THD harmonics L2 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23949": [
+   "Voltage THD harmonics L2 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23950": [
+   "Voltage THD harmonics L2 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23951": [
+   "Voltage THD harmonics L2 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23952": [
+   "Voltage THD harmonics L2 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23953": [
+   "Voltage THD harmonics L2 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23954": [
+   "Voltage THD harmonics L2 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23955": [
+   "Voltage THD harmonics L2 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23956": [
+   "Voltage THD harmonics L2 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23957": [
+   "Voltage THD harmonics L2 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23958": [
+   "Voltage THD harmonics L2 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23959": [
+   "Voltage THD harmonics L2 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23960": [
+   "Voltage THD harmonics L2 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23961": [
+   "Voltage THD harmonics L2 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23962": [
+   "Voltage THD harmonics L2 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23963": [
+   "Voltage THD harmonics L2 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23964": [
+   "Voltage THD harmonics L2 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23965": [
+   "Voltage THD harmonics L2 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23966": [
+   "Voltage THD harmonics L2 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23967": [
+   "Voltage THD harmonics L2 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23968": [
+   "Voltage THD harmonics L2 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23969": [
+   "Voltage THD harmonics L2 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23970": [
+   "Voltage THD harmonics L2 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23971": [
+   "Voltage THD harmonics L2 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23972": [
+   "Voltage THD harmonics L2 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23973": [
+   "Voltage THD harmonics L2 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23974": [
+   "Voltage THD harmonics L2 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23975": [
+   "Voltage THD harmonics L2 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23976": [
+   "Voltage THD harmonics L2 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23977": [
+   "Voltage THD harmonics L2 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23978": [
+   "Voltage THD harmonics L2 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23979": [
+   "Voltage THD harmonics L2 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23980": [
+   "Voltage THD harmonics L2 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23981": [
+   "Voltage THD harmonics L2 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23982": [
+   "Voltage THD harmonics L2 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23983": [
+   "Voltage THD harmonics L2 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23984": [
+   "Voltage THD harmonics L2 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23985": [
+   "Voltage THD harmonics L2 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23986": [
+   "Voltage THD harmonics L2 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23987": [
+   "Voltage THD harmonics L2 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23988": [
+   "Voltage THD harmonics L2 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23989": [
+   "Voltage THD harmonics L2 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23990": [
+   "Voltage THD harmonics L2 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23991": [
+   "Voltage THD harmonics L2 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23992": [
+   "Voltage THD harmonics L2 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23993": [
+   "Voltage THD harmonics L2 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23994": [
+   "Voltage THD harmonics L2 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23995": [
+   "Voltage THD harmonics L2 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23996": [
+   "Voltage THD harmonics L2 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23997": [
+   "Voltage THD harmonics L2 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23998": [
+   "Voltage THD harmonics L2 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "23999": [
+   "Voltage THD harmonics L2 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24065": [
+   "Voltage THD harmonics L3 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24066": [
+   "Voltage THD harmonics L3 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24067": [
+   "Voltage THD harmonics L3 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24068": [
+   "Voltage THD harmonics L3 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24069": [
+   "Voltage THD harmonics L3 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24070": [
+   "Voltage THD harmonics L3 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24071": [
+   "Voltage THD harmonics L3 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24072": [
+   "Voltage THD harmonics L3 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24073": [
+   "Voltage THD harmonics L3 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24074": [
+   "Voltage THD harmonics L3 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24075": [
+   "Voltage THD harmonics L3 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24076": [
+   "Voltage THD harmonics L3 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24077": [
+   "Voltage THD harmonics L3 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24078": [
+   "Voltage THD harmonics L3 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24079": [
+   "Voltage THD harmonics L3 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24080": [
+   "Voltage THD harmonics L3 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24081": [
+   "Voltage THD harmonics L3 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24082": [
+   "Voltage THD harmonics L3 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24083": [
+   "Voltage THD harmonics L3 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24084": [
+   "Voltage THD harmonics L3 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24085": [
+   "Voltage THD harmonics L3 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24086": [
+   "Voltage THD harmonics L3 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24087": [
+   "Voltage THD harmonics L3 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24088": [
+   "Voltage THD harmonics L3 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24089": [
+   "Voltage THD harmonics L3 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24090": [
+   "Voltage THD harmonics L3 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24091": [
+   "Voltage THD harmonics L3 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24092": [
+   "Voltage THD harmonics L3 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24093": [
+   "Voltage THD harmonics L3 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24094": [
+   "Voltage THD harmonics L3 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24095": [
+   "Voltage THD harmonics L3 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24096": [
+   "Voltage THD harmonics L3 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24097": [
+   "Voltage THD harmonics L3 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24098": [
+   "Voltage THD harmonics L3 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24099": [
+   "Voltage THD harmonics L3 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24100": [
+   "Voltage THD harmonics L3 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24101": [
+   "Voltage THD harmonics L3 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24102": [
+   "Voltage THD harmonics L3 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24103": [
+   "Voltage THD harmonics L3 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24104": [
+   "Voltage THD harmonics L3 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24105": [
+   "Voltage THD harmonics L3 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24106": [
+   "Voltage THD harmonics L3 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24107": [
+   "Voltage THD harmonics L3 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24108": [
+   "Voltage THD harmonics L3 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24109": [
+   "Voltage THD harmonics L3 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24110": [
+   "Voltage THD harmonics L3 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24111": [
+   "Voltage THD harmonics L3 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24112": [
+   "Voltage THD harmonics L3 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24113": [
+   "Voltage THD harmonics L3 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24114": [
+   "Voltage THD harmonics L3 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24115": [
+   "Voltage THD harmonics L3 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24116": [
+   "Voltage THD harmonics L3 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24117": [
+   "Voltage THD harmonics L3 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24118": [
+   "Voltage THD harmonics L3 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24119": [
+   "Voltage THD harmonics L3 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24120": [
+   "Voltage THD harmonics L3 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24121": [
+   "Voltage THD harmonics L3 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24122": [
+   "Voltage THD harmonics L3 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24123": [
+   "Voltage THD harmonics L3 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24124": [
+   "Voltage THD harmonics L3 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24125": [
+   "Voltage THD harmonics L3 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24126": [
+   "Voltage THD harmonics L3 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24127": [
+   "Voltage THD harmonics L3 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24193": [
+   "Voltage THD harmonics L1-L2 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24194": [
+   "Voltage THD harmonics L1-L2 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24195": [
+   "Voltage THD harmonics L1-L2 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24196": [
+   "Voltage THD harmonics L1-L2 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24197": [
+   "Voltage THD harmonics L1-L2 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24198": [
+   "Voltage THD harmonics L1-L2 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24199": [
+   "Voltage THD harmonics L1-L2 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24200": [
+   "Voltage THD harmonics L1-L2 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24201": [
+   "Voltage THD harmonics L1-L2 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24202": [
+   "Voltage THD harmonics L1-L2 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24203": [
+   "Voltage THD harmonics L1-L2 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24204": [
+   "Voltage THD harmonics L1-L2 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24205": [
+   "Voltage THD harmonics L1-L2 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24206": [
+   "Voltage THD harmonics L1-L2 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24207": [
+   "Voltage THD harmonics L1-L2 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24208": [
+   "Voltage THD harmonics L1-L2 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24209": [
+   "Voltage THD harmonics L1-L2 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24210": [
+   "Voltage THD harmonics L1-L2 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24211": [
+   "Voltage THD harmonics L1-L2 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24212": [
+   "Voltage THD harmonics L1-L2 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24213": [
+   "Voltage THD harmonics L1-L2 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24214": [
+   "Voltage THD harmonics L1-L2 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24215": [
+   "Voltage THD harmonics L1-L2 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24216": [
+   "Voltage THD harmonics L1-L2 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24217": [
+   "Voltage THD harmonics L1-L2 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24218": [
+   "Voltage THD harmonics L1-L2 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24219": [
+   "Voltage THD harmonics L1-L2 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24220": [
+   "Voltage THD harmonics L1-L2 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24221": [
+   "Voltage THD harmonics L1-L2 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24222": [
+   "Voltage THD harmonics L1-L2 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24223": [
+   "Voltage THD harmonics L1-L2 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24224": [
+   "Voltage THD harmonics L1-L2 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24225": [
+   "Voltage THD harmonics L1-L2 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24226": [
+   "Voltage THD harmonics L1-L2 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24227": [
+   "Voltage THD harmonics L1-L2 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24228": [
+   "Voltage THD harmonics L1-L2 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24229": [
+   "Voltage THD harmonics L1-L2 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24230": [
+   "Voltage THD harmonics L1-L2 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24231": [
+   "Voltage THD harmonics L1-L2 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24232": [
+   "Voltage THD harmonics L1-L2 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24233": [
+   "Voltage THD harmonics L1-L2 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24234": [
+   "Voltage THD harmonics L1-L2 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24235": [
+   "Voltage THD harmonics L1-L2 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24236": [
+   "Voltage THD harmonics L1-L2 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24237": [
+   "Voltage THD harmonics L1-L2 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24238": [
+   "Voltage THD harmonics L1-L2 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24239": [
+   "Voltage THD harmonics L1-L2 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24240": [
+   "Voltage THD harmonics L1-L2 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24241": [
+   "Voltage THD harmonics L1-L2 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24242": [
+   "Voltage THD harmonics L1-L2 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24243": [
+   "Voltage THD harmonics L1-L2 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24244": [
+   "Voltage THD harmonics L1-L2 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24245": [
+   "Voltage THD harmonics L1-L2 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24246": [
+   "Voltage THD harmonics L1-L2 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24247": [
+   "Voltage THD harmonics L1-L2 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24248": [
+   "Voltage THD harmonics L1-L2 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24249": [
+   "Voltage THD harmonics L1-L2 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24250": [
+   "Voltage THD harmonics L1-L2 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24251": [
+   "Voltage THD harmonics L1-L2 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24252": [
+   "Voltage THD harmonics L1-L2 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24253": [
+   "Voltage THD harmonics L1-L2 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24254": [
+   "Voltage THD harmonics L1-L2 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24255": [
+   "Voltage THD harmonics L1-L2 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24321": [
+   "Voltage THD harmonics L3-L2 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24322": [
+   "Voltage THD harmonics L3-L2 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24323": [
+   "Voltage THD harmonics L3-L2 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24324": [
+   "Voltage THD harmonics L3-L2 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24325": [
+   "Voltage THD harmonics L3-L2 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24326": [
+   "Voltage THD harmonics L3-L2 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24327": [
+   "Voltage THD harmonics L3-L2 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24328": [
+   "Voltage THD harmonics L3-L2 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24329": [
+   "Voltage THD harmonics L3-L2 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24330": [
+   "Voltage THD harmonics L3-L2 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24331": [
+   "Voltage THD harmonics L3-L2 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24332": [
+   "Voltage THD harmonics L3-L2 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24333": [
+   "Voltage THD harmonics L3-L2 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24334": [
+   "Voltage THD harmonics L3-L2 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24335": [
+   "Voltage THD harmonics L3-L2 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24336": [
+   "Voltage THD harmonics L3-L2 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24337": [
+   "Voltage THD harmonics L3-L2 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24338": [
+   "Voltage THD harmonics L3-L2 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24339": [
+   "Voltage THD harmonics L3-L2 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24340": [
+   "Voltage THD harmonics L3-L2 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24341": [
+   "Voltage THD harmonics L3-L2 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24342": [
+   "Voltage THD harmonics L3-L2 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24343": [
+   "Voltage THD harmonics L3-L2 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24344": [
+   "Voltage THD harmonics L3-L2 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24345": [
+   "Voltage THD harmonics L3-L2 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24346": [
+   "Voltage THD harmonics L3-L2 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24347": [
+   "Voltage THD harmonics L3-L2 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24348": [
+   "Voltage THD harmonics L3-L2 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24349": [
+   "Voltage THD harmonics L3-L2 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24350": [
+   "Voltage THD harmonics L3-L2 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24351": [
+   "Voltage THD harmonics L3-L2 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24352": [
+   "Voltage THD harmonics L3-L2 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24353": [
+   "Voltage THD harmonics L3-L2 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24354": [
+   "Voltage THD harmonics L3-L2 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24355": [
+   "Voltage THD harmonics L3-L2 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24356": [
+   "Voltage THD harmonics L3-L2 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24357": [
+   "Voltage THD harmonics L3-L2 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24358": [
+   "Voltage THD harmonics L3-L2 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24359": [
+   "Voltage THD harmonics L3-L2 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24360": [
+   "Voltage THD harmonics L3-L2 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24361": [
+   "Voltage THD harmonics L3-L2 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24362": [
+   "Voltage THD harmonics L3-L2 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24363": [
+   "Voltage THD harmonics L3-L2 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24364": [
+   "Voltage THD harmonics L3-L2 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24365": [
+   "Voltage THD harmonics L3-L2 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24366": [
+   "Voltage THD harmonics L3-L2 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24367": [
+   "Voltage THD harmonics L3-L2 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24368": [
+   "Voltage THD harmonics L3-L2 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24369": [
+   "Voltage THD harmonics L3-L2 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24370": [
+   "Voltage THD harmonics L3-L2 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24371": [
+   "Voltage THD harmonics L3-L2 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24372": [
+   "Voltage THD harmonics L3-L2 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24373": [
+   "Voltage THD harmonics L3-L2 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24374": [
+   "Voltage THD harmonics L3-L2 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24375": [
+   "Voltage THD harmonics L3-L2 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24376": [
+   "Voltage THD harmonics L3-L2 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24377": [
+   "Voltage THD harmonics L3-L2 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24378": [
+   "Voltage THD harmonics L3-L2 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24379": [
+   "Voltage THD harmonics L3-L2 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24380": [
+   "Voltage THD harmonics L3-L2 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24381": [
+   "Voltage THD harmonics L3-L2 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24382": [
+   "Voltage THD harmonics L3-L2 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24383": [
+   "Voltage THD harmonics L3-L2 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24449": [
+   "Voltage THD harmonics L1-L3 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24450": [
+   "Voltage THD harmonics L1-L3 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24451": [
+   "Voltage THD harmonics L1-L3 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24452": [
+   "Voltage THD harmonics L1-L3 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24453": [
+   "Voltage THD harmonics L1-L3 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24454": [
+   "Voltage THD harmonics L1-L3 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24455": [
+   "Voltage THD harmonics L1-L3 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24456": [
+   "Voltage THD harmonics L1-L3 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24457": [
+   "Voltage THD harmonics L1-L3 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24458": [
+   "Voltage THD harmonics L1-L3 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24459": [
+   "Voltage THD harmonics L1-L3 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24460": [
+   "Voltage THD harmonics L1-L3 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24461": [
+   "Voltage THD harmonics L1-L3 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24462": [
+   "Voltage THD harmonics L1-L3 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24463": [
+   "Voltage THD harmonics L1-L3 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24464": [
+   "Voltage THD harmonics L1-L3 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24465": [
+   "Voltage THD harmonics L1-L3 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24466": [
+   "Voltage THD harmonics L1-L3 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24467": [
+   "Voltage THD harmonics L1-L3 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24468": [
+   "Voltage THD harmonics L1-L3 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24469": [
+   "Voltage THD harmonics L1-L3 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24470": [
+   "Voltage THD harmonics L1-L3 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24471": [
+   "Voltage THD harmonics L1-L3 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24472": [
+   "Voltage THD harmonics L1-L3 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24473": [
+   "Voltage THD harmonics L1-L3 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24474": [
+   "Voltage THD harmonics L1-L3 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24475": [
+   "Voltage THD harmonics L1-L3 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24476": [
+   "Voltage THD harmonics L1-L3 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24477": [
+   "Voltage THD harmonics L1-L3 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24478": [
+   "Voltage THD harmonics L1-L3 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24479": [
+   "Voltage THD harmonics L1-L3 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24480": [
+   "Voltage THD harmonics L1-L3 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24481": [
+   "Voltage THD harmonics L1-L3 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24482": [
+   "Voltage THD harmonics L1-L3 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24483": [
+   "Voltage THD harmonics L1-L3 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24484": [
+   "Voltage THD harmonics L1-L3 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24485": [
+   "Voltage THD harmonics L1-L3 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24486": [
+   "Voltage THD harmonics L1-L3 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24487": [
+   "Voltage THD harmonics L1-L3 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24488": [
+   "Voltage THD harmonics L1-L3 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24489": [
+   "Voltage THD harmonics L1-L3 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24490": [
+   "Voltage THD harmonics L1-L3 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24491": [
+   "Voltage THD harmonics L1-L3 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24492": [
+   "Voltage THD harmonics L1-L3 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24493": [
+   "Voltage THD harmonics L1-L3 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24494": [
+   "Voltage THD harmonics L1-L3 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24495": [
+   "Voltage THD harmonics L1-L3 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24496": [
+   "Voltage THD harmonics L1-L3 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24497": [
+   "Voltage THD harmonics L1-L3 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24498": [
+   "Voltage THD harmonics L1-L3 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24499": [
+   "Voltage THD harmonics L1-L3 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24500": [
+   "Voltage THD harmonics L1-L3 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24501": [
+   "Voltage THD harmonics L1-L3 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24502": [
+   "Voltage THD harmonics L1-L3 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24503": [
+   "Voltage THD harmonics L1-L3 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24504": [
+   "Voltage THD harmonics L1-L3 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24505": [
+   "Voltage THD harmonics L1-L3 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24506": [
+   "Voltage THD harmonics L1-L3 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24507": [
+   "Voltage THD harmonics L1-L3 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24508": [
+   "Voltage THD harmonics L1-L3 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24509": [
+   "Voltage THD harmonics L1-L3 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24510": [
+   "Voltage THD harmonics L1-L3 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24511": [
+   "Voltage THD harmonics L1-L3 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24577": [
+   "Current harmonics L1 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24578": [
+   "Current harmonics L1 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24579": [
+   "Current harmonics L1 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24580": [
+   "Current harmonics L1 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24581": [
+   "Current harmonics L1 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24582": [
+   "Current harmonics L1 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24583": [
+   "Current harmonics L1 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24584": [
+   "Current harmonics L1 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24585": [
+   "Current harmonics L1 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24586": [
+   "Current harmonics L1 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24587": [
+   "Current harmonics L1 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24588": [
+   "Current harmonics L1 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24589": [
+   "Current harmonics L1 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24590": [
+   "Current harmonics L1 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24591": [
+   "Current harmonics L1 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24592": [
+   "Current harmonics L1 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24593": [
+   "Current harmonics L1 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24594": [
+   "Current harmonics L1 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24595": [
+   "Current harmonics L1 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24596": [
+   "Current harmonics L1 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24597": [
+   "Current harmonics L1 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24598": [
+   "Current harmonics L1 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24599": [
+   "Current harmonics L1 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24600": [
+   "Current harmonics L1 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24601": [
+   "Current harmonics L1 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24602": [
+   "Current harmonics L1 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24603": [
+   "Current harmonics L1 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24604": [
+   "Current harmonics L1 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24605": [
+   "Current harmonics L1 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24606": [
+   "Current harmonics L1 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24607": [
+   "Current harmonics L1 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24608": [
+   "Current harmonics L1 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24609": [
+   "Current harmonics L1 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24610": [
+   "Current harmonics L1 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24611": [
+   "Current harmonics L1 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24612": [
+   "Current harmonics L1 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24613": [
+   "Current harmonics L1 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24614": [
+   "Current harmonics L1 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24615": [
+   "Current harmonics L1 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24616": [
+   "Current harmonics L1 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24617": [
+   "Current harmonics L1 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24618": [
+   "Current harmonics L1 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24619": [
+   "Current harmonics L1 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24620": [
+   "Current harmonics L1 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24621": [
+   "Current harmonics L1 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24622": [
+   "Current harmonics L1 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24623": [
+   "Current harmonics L1 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24624": [
+   "Current harmonics L1 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24625": [
+   "Current harmonics L1 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24626": [
+   "Current harmonics L1 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24627": [
+   "Current harmonics L1 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24628": [
+   "Current harmonics L1 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24629": [
+   "Current harmonics L1 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24630": [
+   "Current harmonics L1 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24631": [
+   "Current harmonics L1 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24632": [
+   "Current harmonics L1 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24633": [
+   "Current harmonics L1 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24634": [
+   "Current harmonics L1 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24635": [
+   "Current harmonics L1 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24636": [
+   "Current harmonics L1 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24637": [
+   "Current harmonics L1 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24638": [
+   "Current harmonics L1 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24639": [
+   "Current harmonics L1 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24705": [
+   "Current harmonics L2 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24706": [
+   "Current harmonics L2 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24707": [
+   "Current harmonics L2 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24708": [
+   "Current harmonics L2 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24709": [
+   "Current harmonics L2 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24710": [
+   "Current harmonics L2 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24711": [
+   "Current harmonics L2 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24712": [
+   "Current harmonics L2 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24713": [
+   "Current harmonics L2 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24714": [
+   "Current harmonics L2 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24715": [
+   "Current harmonics L2 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24716": [
+   "Current harmonics L2 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24717": [
+   "Current harmonics L2 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24718": [
+   "Current harmonics L2 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24719": [
+   "Current harmonics L2 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24720": [
+   "Current harmonics L2 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24721": [
+   "Current harmonics L2 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24722": [
+   "Current harmonics L2 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24723": [
+   "Current harmonics L2 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24724": [
+   "Current harmonics L2 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24725": [
+   "Current harmonics L2 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24726": [
+   "Current harmonics L2 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24727": [
+   "Current harmonics L2 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24728": [
+   "Current harmonics L2 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24729": [
+   "Current harmonics L2 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24730": [
+   "Current harmonics L2 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24731": [
+   "Current harmonics L2 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24732": [
+   "Current harmonics L2 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24733": [
+   "Current harmonics L2 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24734": [
+   "Current harmonics L2 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24735": [
+   "Current harmonics L2 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24736": [
+   "Current harmonics L2 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24737": [
+   "Current harmonics L2 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24738": [
+   "Current harmonics L2 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24739": [
+   "Current harmonics L2 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24740": [
+   "Current harmonics L2 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24741": [
+   "Current harmonics L2 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24742": [
+   "Current harmonics L2 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24743": [
+   "Current harmonics L2 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24744": [
+   "Current harmonics L2 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24745": [
+   "Current harmonics L2 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24746": [
+   "Current harmonics L2 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24747": [
+   "Current harmonics L2 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24748": [
+   "Current harmonics L2 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24749": [
+   "Current harmonics L2 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24750": [
+   "Current harmonics L2 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24751": [
+   "Current harmonics L2 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24752": [
+   "Current harmonics L2 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24753": [
+   "Current harmonics L2 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24754": [
+   "Current harmonics L2 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24755": [
+   "Current harmonics L2 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24756": [
+   "Current harmonics L2 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24757": [
+   "Current harmonics L2 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24758": [
+   "Current harmonics L2 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24759": [
+   "Current harmonics L2 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24760": [
+   "Current harmonics L2 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24761": [
+   "Current harmonics L2 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24762": [
+   "Current harmonics L2 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24763": [
+   "Current harmonics L2 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24764": [
+   "Current harmonics L2 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24765": [
+   "Current harmonics L2 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24766": [
+   "Current harmonics L2 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24767": [
+   "Current harmonics L2 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24833": [
+   "Current harmonics L3 (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24834": [
+   "Current harmonics L3 H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24835": [
+   "Current harmonics L3 H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24836": [
+   "Current harmonics L3 H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24837": [
+   "Current harmonics L3 H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24838": [
+   "Current harmonics L3 H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24839": [
+   "Current harmonics L3 H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24840": [
+   "Current harmonics L3 H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24841": [
+   "Current harmonics L3 H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24842": [
+   "Current harmonics L3 H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24843": [
+   "Current harmonics L3 H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24844": [
+   "Current harmonics L3 H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24845": [
+   "Current harmonics L3 H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24846": [
+   "Current harmonics L3 H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24847": [
+   "Current harmonics L3 H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24848": [
+   "Current harmonics L3 H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24849": [
+   "Current harmonics L3 H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24850": [
+   "Current harmonics L3 H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24851": [
+   "Current harmonics L3 H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24852": [
+   "Current harmonics L3 H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24853": [
+   "Current harmonics L3 H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24854": [
+   "Current harmonics L3 H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24855": [
+   "Current harmonics L3 H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24856": [
+   "Current harmonics L3 H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24857": [
+   "Current harmonics L3 H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24858": [
+   "Current harmonics L3 H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24859": [
+   "Current harmonics L3 H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24860": [
+   "Current harmonics L3 H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24861": [
+   "Current harmonics L3 H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24862": [
+   "Current harmonics L3 H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24863": [
+   "Current harmonics L3 H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24864": [
+   "Current harmonics L3 H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24865": [
+   "Current harmonics L3 H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24866": [
+   "Current harmonics L3 H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24867": [
+   "Current harmonics L3 H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24868": [
+   "Current harmonics L3 H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24869": [
+   "Current harmonics L3 H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24870": [
+   "Current harmonics L3 H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24871": [
+   "Current harmonics L3 H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24872": [
+   "Current harmonics L3 H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24873": [
+   "Current harmonics L3 H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24874": [
+   "Current harmonics L3 H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24875": [
+   "Current harmonics L3 H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24876": [
+   "Current harmonics L3 H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24877": [
+   "Current harmonics L3 H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24878": [
+   "Current harmonics L3 H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24879": [
+   "Current harmonics L3 H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24880": [
+   "Current harmonics L3 H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24881": [
+   "Current harmonics L3 H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24882": [
+   "Current harmonics L3 H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24883": [
+   "Current harmonics L3 H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24884": [
+   "Current harmonics L3 H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24885": [
+   "Current harmonics L3 H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24886": [
+   "Current harmonics L3 H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24887": [
+   "Current harmonics L3 H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24888": [
+   "Current harmonics L3 H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24889": [
+   "Current harmonics L3 H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24890": [
+   "Current harmonics L3 H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24891": [
+   "Current harmonics L3 H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24892": [
+   "Current harmonics L3 H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24893": [
+   "Current harmonics L3 H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24894": [
+   "Current harmonics L3 H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24895": [
+   "Current harmonics L3 H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24961": [
+   "Current harmonics N (THD)",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24962": [
+   "Current harmonics N H2",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24963": [
+   "Current harmonics N H3",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24964": [
+   "Current harmonics N H4",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24965": [
+   "Current harmonics N H5",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24966": [
+   "Current harmonics N H6",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24967": [
+   "Current harmonics N H7",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24968": [
+   "Current harmonics N H8",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24969": [
+   "Current harmonics N H9",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24970": [
+   "Current harmonics N H10",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24971": [
+   "Current harmonics N H11",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24972": [
+   "Current harmonics N H12",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24973": [
+   "Current harmonics N H13",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24974": [
+   "Current harmonics N H14",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24975": [
+   "Current harmonics N H15",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24976": [
+   "Current harmonics N H16",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24977": [
+   "Current harmonics N H17",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24978": [
+   "Current harmonics N H18",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24979": [
+   "Current harmonics N H19",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24980": [
+   "Current harmonics N H20",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24981": [
+   "Current harmonics N H21",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24982": [
+   "Current harmonics N H22",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24983": [
+   "Current harmonics N H23",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24984": [
+   "Current harmonics N H24",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24985": [
+   "Current harmonics N H25",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24986": [
+   "Current harmonics N H26",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24987": [
+   "Current harmonics N H27",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24988": [
+   "Current harmonics N H28",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24989": [
+   "Current harmonics N H29",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24990": [
+   "Current harmonics N H30",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24991": [
+   "Current harmonics N H31",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24992": [
+   "Current harmonics N H32",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24993": [
+   "Current harmonics N H33",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24994": [
+   "Current harmonics N H34",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24995": [
+   "Current harmonics N H35",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24996": [
+   "Current harmonics N H36",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24997": [
+   "Current harmonics N H37",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24998": [
+   "Current harmonics N H38",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "24999": [
+   "Current harmonics N H39",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25000": [
+   "Current harmonics N H40",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25001": [
+   "Current harmonics N H41",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25002": [
+   "Current harmonics N H42",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25003": [
+   "Current harmonics N H43",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25004": [
+   "Current harmonics N H44",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25005": [
+   "Current harmonics N H45",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25006": [
+   "Current harmonics N H46",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25007": [
+   "Current harmonics N H47",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25008": [
+   "Current harmonics N H48",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25009": [
+   "Current harmonics N H49",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25010": [
+   "Current harmonics N H50",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25011": [
+   "Current harmonics N H51",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25012": [
+   "Current harmonics N H52",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25013": [
+   "Current harmonics N H53",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25014": [
+   "Current harmonics N H54",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25015": [
+   "Current harmonics N H55",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25016": [
+   "Current harmonics N H56",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25017": [
+   "Current harmonics N H57",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25018": [
+   "Current harmonics N H58",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25019": [
+   "Current harmonics N H59",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25020": [
+   "Current harmonics N H60",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25021": [
+   "Current harmonics N H61",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25022": [
+   "Current harmonics N H62",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25023": [
+   "Current harmonics N H63",
+   "%",
+   "UINT16",
+   "Power Quality",
+   0.1
+  ],
+  "25089": [
+   "Unbalances Line voltage",
    "%",
    "UINT32",
-   "Measurement"
+   "Power Quality",
+   0.1
   ],
-  "25856": [
-   "Errors Log",
+  "25091": [
+   "Unbalances Phase voltage",
+   "%",
+   "UINT32",
+   "Power Quality",
+   0.1
+  ],
+  "25093": [
+   "Unbalances Current",
+   "%",
+   "UINT32",
+   "Power Quality",
+   0.1
+  ],
+  "25857": [
+   "Errors Log Header - Get next entry",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "26032": [
-   "Alarms log",
+  "25858": [
+   "Errors Log Header - Entry Number",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "26208": [
-   "Audit Log",
+  "25864": [
+   "Errors Log Header - Direction",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "26384": [
-   "Warnings log",
+  "26033": [
+   "Alarms log Header - Get next entry",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "26560": [
-   "Power Outage Log",
+  "26034": [
+   "Alarms log Header - Entry Number",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "35335": [
-   "Current tariff",
+  "26040": [
+   "Alarms log Header - Direction",
    "",
    "UINT16",
-   "Measurement"
+   "Notifications"
   ],
-  "35840": [
-   "Transformer ratios",
+  "26209": [
+   "Audit Log Header - Get next entry",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26210": [
+   "Audit Log Header - Entry Number",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26216": [
+   "Audit Log Header - Direction",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26225": [
+   "Audit Log Data block - Entry_Num",
    "",
    "UINT32",
-   "Measurement"
+   "Notifications"
   ],
-  "36064": [
-   "CO2 conversion factor actIive energy",
+  "26227": [
+   "Audit Log Data block - Timestamp (seconds from 2010-01-01",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26229": [
+   "Audit Log Data block - Upgrade_Counter",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26236": [
+   "Audit Log Data block - TRAFO_V_Prim",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26238": [
+   "Audit Log Data block - TRAFO_V_Sec",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26240": [
+   "Audit Log Data block - TRAFO_I_Prim",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26242": [
+   "Audit Log Data block - TRAFO_I_Sec",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26244": [
+   "Audit Log Data block - TRAFO_IN_Prim",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26246": [
+   "Audit Log Data block - TRAFO_IN_Sec",
+   "",
+   "UINT32",
+   "Notifications"
+  ],
+  "26248": [
+   "Audit Log Data block - WIRES",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26249": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TOTAL",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26253": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_L1",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26257": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_L2",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26261": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_L3",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26265": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR1",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26269": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR2",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26273": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR3",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26277": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR4",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26281": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR5",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26285": [
+   "Audit Log Data block - ACTIVE_ENERGY_IMPORT_TAR6",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26289": [
+   "Audit Log Data block - ACTIVE_ENERGY_EXPORT_TOTAL",
+   "",
+   "UINT64",
+   "Notifications",
+   0.001
+  ],
+  "26385": [
+   "Warnings log Header - Get next entry",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26386": [
+   "Warnings log Header - Entry Number",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26392": [
+   "Warnings log Header - Direction",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26561": [
+   "Power Outage Log Header - Get next entry",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26562": [
+   "Power Outage Log Header - Entry Number",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "26568": [
+   "Power Outage Log Header - Direction",
+   "",
+   "UINT16",
+   "Notifications"
+  ],
+  "35336": [
+   "Current tariff Current active tariff (form 1 to 6)",
+   "",
+   "UINT16",
+   "Configuration - Tariffs"
+  ],
+  "35841": [
+   "Transformer ratios CT L1,L2,L3 ratio (Numerator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "35843": [
+   "Transformer ratios CT L1,L2,L3 ratio (Denominator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "35845": [
+   "Transformer ratios VT ratio (Numerator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "35847": [
+   "Transformer ratios VT ratio (Denominator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "35849": [
+   "Transformer ratios CT Neutral ratio (Numerator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "35851": [
+   "Transformer ratios CT Neutral ratio (Denominator)",
+   "",
+   "UINT32",
+   "Configuration - Installation"
+  ],
+  "36065": [
+   "CO2 conversion factor actIive energy Range: 0.001 - 9.999",
    "kg / kWh",
    "UINT32",
-   "Measurement"
+   "Configuration - Energy Conversion",
+   0.001
   ],
-  "36066": [
-   "Currency conversion factor active enenrgy",
+  "36067": [
+   "Currency conversion factor active enenrgy Range: 0.001 - 999999.000",
    "Currency / kWh",
    "UINT32",
-   "Measurement"
+   "Configuration - Energy Conversion",
+   0.001
   ],
-  "36069": [
-   "Wires",
+  "36070": [
+   "Wires See Details sheet",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Installation"
   ],
-  "36075": [
-   "Modbus RTU",
+  "36076": [
+   "Modbus RTU Address: 1 - 247",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Communication"
   ],
-  "36079": [
-   "Modbus TCP/IP",
-   "",
-   "UINT16",
-   "Measurement"
-  ],
-  "36087": [
-   "Up/Down Counters",
+  "36077": [
+   "Modbus RTU Baudrate: 9600, 19200, 38400, 57600, 115200",
    "",
    "UINT32",
-   "Measurement"
+   "Configuration - Communication"
   ],
-  "36093": [
-   "HMI Config",
+  "36079": [
+   "Modbus RTU Parity: 2- none; 1-even; 0- odd",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Communication"
   ],
-  "36604": [
+  "36080": [
+   "Modbus TCP/IP DHCP: 0-disable; 1- enable",
+   "",
+   "UINT16",
+   "Configuration - Communication"
+  ],
+  "36081": [
+   "Modbus TCP/IP IP: A.B.C.D -> 0xAABBCCDD",
+   "",
+   "UINT32",
+   "Configuration - Communication"
+  ],
+  "36083": [
+   "Modbus TCP/IP Mask: A.B.C.D -> 0xAABBCCDD",
+   "",
+   "UINT32",
+   "Configuration - Communication"
+  ],
+  "36085": [
+   "Modbus TCP/IP Gateway: A.B.C.D -> 0xAABBCCDD",
+   "",
+   "UINT32",
+   "Configuration - Communication"
+  ],
+  "36087": [
+   "Modbus TCP/IP TCP Port: 502(default), 0xFFFF (max value)",
+   "",
+   "UINT16",
+   "Configuration - Communication"
+  ],
+  "36088": [
+   "Up/Down Counters Up Counter",
+   "",
+   "UINT32",
+   "Timers"
+  ],
+  "36090": [
+   "Up/Down Counters Down Counter",
+   "",
+   "UINT32",
+   "Timers"
+  ],
+  "36092": [
+   "Up/Down Counters Down Counter Reset Value",
+   "",
+   "UINT32",
+   "Configuration - Timers"
+  ],
+  "36094": [
+   "HMI Config Brightness (range: 0 - 255)",
+   "",
+   "UINT16",
+   "Configuration - Unit"
+  ],
+  "36095": [
+   "HMI Config Language (range: 0-max language number)",
+   "",
+   "UINT16",
+   "Configuration - Unit"
+  ],
+  "36605": [
    "Bluetooth Enable",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Unit"
   ],
-  "36624": [
-   "I/O settings - Pulse input ratio",
+  "36625": [
+   "I/O settings - Pulse input ratio Scaler of pulse input counter",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - I/O"
   ],
-  "36626": [
-   "I/O settings - Pulse input unit",
+  "36627": [
+   "I/O settings - Pulse input unit Unit visible on HMI. See manual for the list of available values.",
    "",
    "UINT16",
-   "Measurement"
-  ],
-  "36695": [
-   "Reset Logs",
-   "",
-   "UINT16",
-   "Measurement"
+   "Configuration - I/O"
   ],
   "36696": [
-   "Reset historical functionality",
+   "Reset Logs Write 1 to perform the reset",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Reset"
   ],
   "36697": [
-   "Reset Timer",
+   "Reset historical functionality Write 1 to perform the reset",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Reset"
   ],
   "36698": [
-   "Reset Energy",
+   "Reset Timer Write 1 to perform the reset",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Reset"
   ],
   "36699": [
-   "Reset Factory setting default",
+   "Reset Energy Write 1 to perform the reset",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Reset"
   ],
   "36700": [
-   "Reset Max / Min / Average",
+   "Reset Factory setting default Write 1 to perform the reset",
    "",
    "UINT16",
-   "Measurement"
+   "Configuration - Reset"
   ],
-  "51994": [
-   "Active power total Scaler 1",
+  "36701": [
+   "Reset Max / Min / Average Write 1 to perform the reset",
+   "",
+   "UINT16",
+   "Configuration - Reset"
+  ],
+  "51995": [
+   "Active power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "51996": [
-   "Active power L1 Scaler 1",
+  "51997": [
+   "Active power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "51998": [
-   "Active power L2 Scaler 1",
+  "51999": [
+   "Active power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52000": [
-   "Active power L3 Scaler 1",
+  "52001": [
+   "Active power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52002": [
-   "Reactive power total Scaler 1",
+  "52003": [
+   "Reactive power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52004": [
-   "Reactive power L1 Scaler 1",
+  "52005": [
+   "Reactive power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52006": [
-   "Reactive power L2 Scaler 1",
+  "52007": [
+   "Reactive power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52008": [
-   "Reactive power L3 Scaler 1",
+  "52009": [
+   "Reactive power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52010": [
-   "Apparent power total Scaler 1",
+  "52011": [
+   "Apparent power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52012": [
-   "Apparent power L1 Scaler 1",
+  "52013": [
+   "Apparent power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52014": [
-   "Apparent power L2 Scaler 1",
+  "52015": [
+   "Apparent power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52016": [
-   "Apparent power L3 Scaler 1",
+  "52017": [
+   "Apparent power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Real-Time values"
   ],
-  "52200": [
-   "Average Active power total Scaler 1",
+  "52201": [
+   "Average Active power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52202": [
-   "Average Active power L1 Scaler 1",
+  "52203": [
+   "Average Active power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52204": [
-   "Average Active power L2 Scaler 1",
+  "52205": [
+   "Average Active power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52206": [
-   "Average Active power L3 Scaler 1",
+  "52207": [
+   "Average Active power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52208": [
-   "Average Reactive power total Scaler 1",
+  "52209": [
+   "Average Reactive power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52210": [
-   "Average Reactive power L1 Scaler 1",
+  "52211": [
+   "Average Reactive power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52212": [
-   "Average Reactive power L2 Scaler 1",
+  "52213": [
+   "Average Reactive power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52214": [
-   "Average Reactive power L3 Scaler 1",
+  "52215": [
+   "Average Reactive power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52216": [
-   "Average Apparent power total Scaler 1",
+  "52217": [
+   "Average Apparent power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52218": [
-   "Average Apparent power L1 Scaler 1",
+  "52219": [
+   "Average Apparent power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52220": [
-   "Average Apparent power L2 Scaler 1",
+  "52221": [
+   "Average Apparent power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52222": [
-   "Average Apparent power L3 Scaler 1",
+  "52223": [
+   "Average Apparent power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52260": [
-   "Max Active power total Scaler 1",
+  "52261": [
+   "Max Active power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52262": [
-   "Max Active power L1 Scaler 1",
+  "52263": [
+   "Max Active power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52264": [
-   "Max Active power L2 Scaler 1",
+  "52265": [
+   "Max Active power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52266": [
-   "Max Active power L3 Scaler 1",
+  "52267": [
+   "Max Active power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52268": [
-   "Max Reactive power total Scaler 1",
+  "52269": [
+   "Max Reactive power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52270": [
-   "Max Reactive power L1 Scaler 1",
+  "52271": [
+   "Max Reactive power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52272": [
-   "Max Reactive power L2 Scaler 1",
+  "52273": [
+   "Max Reactive power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52274": [
-   "Max Reactive power L3 Scaler 1",
+  "52275": [
+   "Max Reactive power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52276": [
-   "Max Apparent power total Scaler 1",
+  "52277": [
+   "Max Apparent power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52278": [
-   "Max Apparent power L1 Scaler 1",
+  "52279": [
+   "Max Apparent power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52280": [
-   "Max Apparent power L2 Scaler 1",
+  "52281": [
+   "Max Apparent power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52282": [
-   "Max Apparent power L3 Scaler 1",
+  "52283": [
+   "Max Apparent power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52380": [
-   "Min Active power total Scaler 1",
+  "52381": [
+   "Min Active power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52382": [
-   "Min Active power L1 Scaler 1",
+  "52383": [
+   "Min Active power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52384": [
-   "Min Active power L2 Scaler 1",
+  "52385": [
+   "Min Active power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52386": [
-   "Min Active power L3 Scaler 1",
+  "52387": [
+   "Min Active power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "W",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52388": [
-   "Min Reactive power total Scaler 1",
+  "52389": [
+   "Min Reactive power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52390": [
-   "Min Reactive power L1 Scaler 1",
+  "52391": [
+   "Min Reactive power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52392": [
-   "Min Reactive power L2 Scaler 1",
+  "52393": [
+   "Min Reactive power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52394": [
-   "Min Reactive power L3 Scaler 1",
+  "52395": [
+   "Min Reactive power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VAR",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52396": [
-   "Min Apparent power total Scaler 1",
+  "52397": [
+   "Min Apparent power total Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52398": [
-   "Min Apparent power L1 Scaler 1",
+  "52399": [
+   "Min Apparent power L1 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52400": [
-   "Min Apparent power L2 Scaler 1",
+  "52401": [
+   "Min Apparent power L2 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ],
-  "52402": [
-   "Min Apparent power L3 Scaler 1",
+  "52403": [
+   "Min Apparent power L3 Scaler 1 Data value - available from FW version P1.3.10.0",
    "VA",
    "INT32",
-   "Measurement"
+   "Avg/Min/Max values"
   ]
  }
 }

@@ -32,8 +32,24 @@ DECODERS = {
     'INT32':   (4, lambda b: None if (v := struct.unpack('>i', b)[0]) == -2147483648 else float(v)),
     'UINT32':  (4, lambda b: None if (v := struct.unpack('>I', b)[0]) == 0xFFFFFFFF else float(v)),
     'INT64':   (8, lambda b: None if (v := struct.unpack('>q', b)[0]) == -2**63 else float(v)),
+    'UINT64':  (8, lambda b: None if (v := struct.unpack('>Q', b)[0]) == 2**64 - 1 else float(v)),
     'DATETIME': (8, lambda b: None),  # mostrar como raw hex
 }
+
+
+def _entry(reg_map: dict, reg_num: int) -> tuple[str, str, str, str, float]:
+    """Entrada del mapa como (name, unit, data_type, category, scale); la
+    escala es opcional en el mapa y vale 1 si no está."""
+    entry = reg_map[reg_num]
+    scale = float(entry[4]) if len(entry) > 4 and entry[4] is not None else 1.0
+    return entry[0], entry[1], entry[2], entry[3], scale
+
+
+def _apply_scale(value: Optional[float], scale: float) -> Optional[float]:
+    if value is None or scale == 1.0:
+        return value
+    # round(…, 12) quita el ruido binario (2301 * 0.1 = 230.10000000000002).
+    return round(value * scale, 12)
 
 
 def word_swap(data: bytes) -> bytes:
@@ -110,7 +126,8 @@ def decode_frame(
 ) -> list[DecodedValue]:
     """
     Decodifica los bytes de una trama Receive usando el mapa de registros.
-    reg_map: {register_num: (name, unit, data_type, category)}
+    reg_map: {register_num: (name, unit, data_type, category[, scale])}
+    El valor decodificado se multiplica por ``scale`` si la entrada la trae.
 
     Si expected_qty > 0, el rango esperado es [start_addr+1 .. start_addr+expected_qty]
     y se emiten entradas N/A para registros del mapa que no llegaron (trama truncada).
@@ -124,12 +141,13 @@ def decode_frame(
         reg_num = start_addr + 1 + offset // 2
 
         if reg_num in reg_map:
-            reg_name, unit, data_type, category = reg_map[reg_num]
+            reg_name, unit, data_type, category, scale = _entry(reg_map, reg_num)
         else:
             reg_name = '(sin doc.)'
             unit = ''
             data_type = 'FLOAT32'
             category = ''
+            scale = 1.0
 
         size, decoder = DECODERS.get(data_type, DECODERS['FLOAT32'])
 
@@ -146,7 +164,7 @@ def decode_frame(
             register=reg_num,
             name=reg_name,
             category=category,
-            value=decoder(chunk),
+            value=_apply_scale(decoder(chunk), scale),
             unit=unit,
             data_type=data_type,
             raw_hex=raw_hex,
@@ -171,7 +189,7 @@ def decode_frame(
 
         elif reg_num in reg_map:
             # Registro del mapa que no llegó (trama truncada)
-            reg_name, unit, data_type, category = reg_map[reg_num]
+            reg_name, unit, data_type, category, _ = _entry(reg_map, reg_num)
             size = DECODERS.get(data_type, DECODERS['FLOAT32'])[0]
             results.append(DecodedValue(
                 timestamp=timestamp, eki_name=eki_name, trans_id=trans_id,

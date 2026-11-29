@@ -86,7 +86,9 @@ PC destino, coloca un `Ekis.xlsx` junto al `.exe`.
 ## Mapas de registros
 
 En runtime, **todos** los medidores se sirven desde un único mapa unificado:
-`data/regmaps.json` (`{medidor: {registro: [nombre, unidad, tipo, categoría]}}`).
+`data/regmaps.json` (`{medidor: {registro: [nombre, unidad, tipo, categoría, escala?]}}`).
+`registro` es la dirección PDU + 1; la `escala` es opcional (vale 1 si falta) y
+multiplica el valor crudo, como en el ABB M4M (0,1 V; 0,01 A; 0,01 kWh…).
 `regmaps.get_reg_map` resuelve el alias del medidor a su id canónico y busca en
 ese JSON; si faltara, recurre al loader original como fallback.
 
